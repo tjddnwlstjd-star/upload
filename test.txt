@@ -1,0 +1,5 @@
+total 8
+drwxr-xr-x 1 YUHAN 197121 0 Apr  9 11:11 ./
+drwxr-xr-x 1 YUHAN 197121 0 Apr  9 11:09 ../
+drwxr-xr-x 1 YUHAN 197121 0 Apr  9 11:10 .git/
+-rw-r--r-- 1 YUHAN 197121 0 Apr  9 11:11 test.txt
